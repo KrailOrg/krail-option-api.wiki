@@ -2,6 +2,30 @@
 # Change Log for krail-option-api
 
 
+# [0.10.0.0.57bb5da](https://github.com/davidsowerby/krail-option-api/tree/0.10.0.0.57bb5da) (2017-08-19)
+
+## Summary
+
+- Enabled changelog generation
+- Incorporated option-persist-api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Enabled changelog generation
+
+
+---
+
+Incorporated option-persist-api
+
+
+---
+---
+
 # [0.9.0.0.9041b3d](https://github.com/davidsowerby/krail-option-api/tree/0.9.0.0.9041b3d) (2017-08-17)
 
 ## Summary
