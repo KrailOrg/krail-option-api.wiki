@@ -2,6 +2,24 @@
 # Change Log for krail-option-api
 
 
+# [0.11.0.0.5cbb9b2](https://github.com/davidsowerby/krail-option-api/tree/0.11.0.0.5cbb9b2) (2017-08-19)
+
+## Summary
+
+- Updated krail-i18n-api
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated krail-i18n-api
+
+
+---
+---
+
 # [0.10.0.0.57bb5da](https://github.com/davidsowerby/krail-option-api/tree/0.10.0.0.57bb5da) (2017-08-19)
 
 ## Summary
