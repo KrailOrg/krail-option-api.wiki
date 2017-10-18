@@ -2,7 +2,25 @@
 # Change Log for krail-option-api
 
 
-# [0.15.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2017-10-18)
+# [0.15.1.0](https://github.com/davidsowerby/krail-option-api/tree/) (2017-10-18)
+
+## Summary
+
+- Updated compile dependencies
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated compile dependencies
+
+
+---
+---
+
+# [0.15.0.0](https://github.com/davidsowerby/krail-option-api/tree/0.15.0.0) (2017-10-18)
 
 ## Summary
 
