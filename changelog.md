@@ -2,6 +2,54 @@
 # Change Log for krail-option-api
 
 
+# [0.15.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2017-10-18)
+
+## Summary
+
+- OptionContext no longer has optionValueChanged() method, also eliminating the need to make it genericised.  Option implementation sends a bus message instead of using a direct callback, as option changes could be consumed anywhere
+- removed mavenLocal()
+- Removed Kotlin, updated kaytee-plugin
+
+
+## Issues closed
+   None
+
+## Detail
+
+OptionContext no longer has optionValueChanged() method, also eliminating the need to make it genericised.  Option implementation sends a bus message instead of using a direct callback, as option changes could be consumed anywhere
+
+
+---
+
+removed mavenLocal()
+
+
+---
+
+Removed Kotlin, updated kaytee-plugin
+
+
+---
+---
+
+# [0.14.0.0.779c3d4](https://github.com/davidsowerby/krail-option-api/tree/0.14.0.0.779c3d4) (2017-08-21)
+
+## Summary
+
+- Added OptionConfigurationException, MockOptionContext and a couple of tests from the core
+
+
+## Issues closed
+   None
+
+## Detail
+
+Added OptionConfigurationException, MockOptionContext and a couple of tests from the core
+
+
+---
+---
+
 # [0.13.0.0.8b5407b](https://github.com/davidsowerby/krail-option-api/tree/0.13.0.0.8b5407b) (2017-08-20)
 
 ## Summary
