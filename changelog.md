@@ -2,7 +2,25 @@
 # Change Log for krail-option-api
 
 
-# [0.16.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2017-10-18)
+# [0.17.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2017-10-21)
+
+## Summary
+
+- OptionCache provides new asMap() method.  Option provides access to the cache it is using, and new method getValueFromCache
+
+
+## Issues closed
+   None
+
+## Detail
+
+OptionCache provides new asMap() method.  Option provides access to the cache it is using, and new method getValueFromCache
+
+
+---
+---
+
+# [0.16.0.0](https://github.com/davidsowerby/krail-option-api/tree/0.16.0.0) (2017-10-18)
 
 ## Summary
 
