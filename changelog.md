@@ -2,7 +2,31 @@
 # Change Log for krail-option-api
 
 
-# [0.17.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2017-10-21)
+# [0.17.2.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-01-10)
+
+## Summary
+
+- Updatedkrail-i18n-api:0.15.3.0 and Gradle wrapper to 4.4.1
+- Updated krail-i18n-api:0.15.2.0 and corrected gitignore not to exclude Gradle wrapper
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updatedkrail-i18n-api:0.15.3.0 and Gradle wrapper to 4.4.1
+
+
+---
+
+Updated krail-i18n-api:0.15.2.0 and corrected gitignore not to exclude Gradle wrapper
+
+
+---
+---
+
+# [0.17.0.0](https://github.com/davidsowerby/krail-option-api/tree/0.17.0.0) (2017-10-21)
 
 ## Summary
 
