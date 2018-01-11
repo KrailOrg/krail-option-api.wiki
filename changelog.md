@@ -2,7 +2,25 @@
 # Change Log for krail-option-api
 
 
-# [0.17.2.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-01-10)
+# [0.18.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-01-11)
+
+## Summary
+
+- Removed OptionContainerProvider.  It was a necessary eveil when using with Vaadin, but no longer required as Vaadin 8 has dropped the use of Container.
+
+
+## Issues closed
+   None
+
+## Detail
+
+Removed OptionContainerProvider.  It was a necessary eveil when using with Vaadin, but no longer required as Vaadin 8 has dropped the use of Container.
+
+
+---
+---
+
+# [0.17.2.0](https://github.com/davidsowerby/krail-option-api/tree/0.17.2.0) (2018-01-10)
 
 ## Summary
 
