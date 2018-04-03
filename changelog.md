@@ -2,7 +2,25 @@
 # Change Log for krail-option-api
 
 
-# [0.18.0.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-01-11)
+# [0.18.1.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-04-03)
+
+## Summary
+
+- Appropriate classes made Serializable
+
+
+## Issues closed
+   None
+
+## Detail
+
+Appropriate classes made Serializable
+
+
+---
+---
+
+# [0.18.0.0](https://github.com/davidsowerby/krail-option-api/tree/0.18.0.0) (2018-01-11)
 
 ## Summary
 
@@ -184,29 +202,6 @@ Enabled changelog generation
 
 Incorporated option-persist-api
 
-
----
----
-
-# [0.9.0.0.9041b3d](https://github.com/davidsowerby/krail-option-api/tree/0.9.0.0.9041b3d) (2017-08-17)
-
-## Summary
-
-- Initial extract from Krail core
-- Initial commit
-
-
-## Issues closed
-   None
-
-## Detail
-
-Initial extract from Krail core
-
-
----
-
-Initial commit
 
 ---
 ---
