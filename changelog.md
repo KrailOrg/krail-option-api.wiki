@@ -2,7 +2,31 @@
 # Change Log for krail-option-api
 
 
-# [0.18.1.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-04-03)
+# [0.18.2.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-04-30)
+
+## Summary
+
+- i18n-api updated
+- Serializable removed from OptionCache
+
+
+## Issues closed
+   None
+
+## Detail
+
+i18n-api updated
+
+
+---
+
+Serializable removed from OptionCache
+
+
+---
+---
+
+# [0.18.1.0](https://github.com/davidsowerby/krail-option-api/tree/0.18.1.0) (2018-04-03)
 
 ## Summary
 
@@ -177,30 +201,6 @@ Added OptionConfigurationException, MockOptionContext and a couple of tests from
 ## Detail
 
 Updated i18n-api
-
-
----
----
-
-# [0.10.0.0.57bb5da](https://github.com/davidsowerby/krail-option-api/tree/0.10.0.0.57bb5da) (2017-08-19)
-
-## Summary
-
-- Enabled changelog generation
-- Incorporated option-persist-api
-
-
-## Issues closed
-   None
-
-## Detail
-
-Enabled changelog generation
-
-
----
-
-Incorporated option-persist-api
 
 
 ---
