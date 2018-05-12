@@ -2,7 +2,25 @@
 # Change Log for krail-option-api
 
 
-# [0.18.3.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-05-12)
+# [0.18.4.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-05-12)
+
+## Summary
+
+- Dependency update
+
+
+## Issues closed
+   None
+
+## Detail
+
+Dependency update
+
+
+---
+---
+
+# [0.18.3.0](https://github.com/davidsowerby/krail-option-api/tree/0.18.3.0) (2018-05-12)
 
 ## Summary
 
@@ -183,24 +201,6 @@ removed mavenLocal()
 ---
 
 Removed Kotlin, updated kaytee-plugin
-
-
----
----
-
-# [0.14.0.0.779c3d4](https://github.com/davidsowerby/krail-option-api/tree/0.14.0.0.779c3d4) (2017-08-21)
-
-## Summary
-
-- Added OptionConfigurationException, MockOptionContext and a couple of tests from the core
-
-
-## Issues closed
-   None
-
-## Detail
-
-Added OptionConfigurationException, MockOptionContext and a couple of tests from the core
 
 
 ---
