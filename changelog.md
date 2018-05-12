@@ -2,7 +2,25 @@
 # Change Log for krail-option-api
 
 
-# [0.18.2.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-04-30)
+# [0.18.3.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-05-12)
+
+## Summary
+
+- Serializable removed from Option interface, used at implementation level instead (otherwise MockOption needs to be Serializable)
+
+
+## Issues closed
+   None
+
+## Detail
+
+Serializable removed from Option interface, used at implementation level instead (otherwise MockOption needs to be Serializable)
+
+
+---
+---
+
+# [0.18.2.0](https://github.com/davidsowerby/krail-option-api/tree/0.18.2.0) (2018-04-30)
 
 ## Summary
 
@@ -183,24 +201,6 @@ Removed Kotlin, updated kaytee-plugin
 ## Detail
 
 Added OptionConfigurationException, MockOptionContext and a couple of tests from the core
-
-
----
----
-
-# [0.13.0.0.8b5407b](https://github.com/davidsowerby/krail-option-api/tree/0.13.0.0.8b5407b) (2017-08-20)
-
-## Summary
-
-- Updated i18n-api
-
-
-## Issues closed
-   None
-
-## Detail
-
-Updated i18n-api
 
 
 ---
