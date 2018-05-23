@@ -2,7 +2,29 @@
 # Change Log for krail-option-api
 
 
-# [0.18.4.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-05-12)
+# [0.18.5.0](https://github.com/davidsowerby/krail-option-api/tree/) (2018-05-23)
+
+## Summary
+
+- Fix [2](https://github.com/KrailOrg/krail-option-api/issues/2) OptionKey is Serializable
+
+
+## Issues closed
+
+### Tasks
+- [2](https://github.com/KrailOrg/krail-option-api/issues/2) OptionKey needs to be Serializable
+ 
+
+
+## Detail
+
+Fix [2](https://github.com/KrailOrg/krail-option-api/issues/2) OptionKey is Serializable
+
+
+---
+---
+
+# [0.18.4.0](https://github.com/davidsowerby/krail-option-api/tree/0.18.4.0) (2018-05-12)
 
 ## Summary
 
@@ -171,36 +193,6 @@ OptionChangeMessage added
 ## Detail
 
 Updated compile dependencies
-
-
----
----
-
-# [0.15.0.0](https://github.com/davidsowerby/krail-option-api/tree/0.15.0.0) (2017-10-18)
-
-## Summary
-
-- OptionContext no longer has optionValueChanged() method, also eliminating the need to make it genericised.  Option implementation sends a bus message instead of using a direct callback, as option changes could be consumed anywhere
-- removed mavenLocal()
-- Removed Kotlin, updated kaytee-plugin
-
-
-## Issues closed
-   None
-
-## Detail
-
-OptionContext no longer has optionValueChanged() method, also eliminating the need to make it genericised.  Option implementation sends a bus message instead of using a direct callback, as option changes could be consumed anywhere
-
-
----
-
-removed mavenLocal()
-
-
----
-
-Removed Kotlin, updated kaytee-plugin
 
 
 ---
